@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Duvvuru Varshith Reddy | Aspiring Software Developer</title>
+  <meta name="description" content="Portfolio of Duvvuru Varshith Reddy, B.Tech CSE (AI & ML) student at Audisankara College of Engineering and Technology, Gudur, Andhra Pradesh. Aspiring software developer and web development enthusiast.">
+  <meta name="author" content="Duvvuru Varshith Reddy">
+  <meta property="og:title" content="Duvvuru Varshith Reddy | Portfolio">
+  <meta property="og:description" content="Aspiring Software Developer and B.Tech CSE (AI & ML) student.">
+  <meta property="og:type" content="website">
+  <meta name="theme-color" content="#030a1c">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;600;700;800&family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div id="loader" aria-hidden="true"><div class="loader-ring"></div><p>Loading portfolio</p></div>
+  <canvas id="particles" aria-hidden="true"></canvas>
+  <div class="bg-glow" aria-hidden="true"></div>
+  <div class="cursor-dot" aria-hidden="true"></div>
+  <div class="cursor-ring" aria-hidden="true"></div>
+
+  <header class="nav" id="nav">
+    <a href="#home" class="logo" aria-label="Home">DVR<span>.</span></a>
+    <nav aria-label="Main navigation">
+      <ul id="menu">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#education">Education</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#certificates">Certificates</a></li>
+        <li><a href="#internship">Internship</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+    <div class="nav-actions">
+      <button id="themeToggle" class="icon-btn" aria-label="Toggle dark and light mode">🌙</button>
+      <button id="menuBtn" class="icon-btn menu-btn" aria-label="Open menu" aria-expanded="false" aria-controls="menu">☰</button>
+    </div>
+  </header>
+
+  <main>
+    <!-- HOME -->
+    <section id="home" class="hero">
+      <div class="hero-text">
+        <p class="hello">Hi, I'm</p>
+        <h1>Duvvuru<br>Varshith Reddy</h1>
+        <p class="typing-line"><span id="typed"></span><span class="caret" aria-hidden="true"></span></p>
+        <p class="hero-sub">I build simple, clean web projects and I'm learning how AI and software come together.</p>
+        <div class="btn-row">
+          <a href="#projects" class="btn btn-primary">Explore My Work</a>
+          <a href="#contact" class="btn btn-ghost">Contact Me</a>
+          <a href="resume.pdf" download class="btn btn-ghost">Download Resume</a>
+        </div>
+        <div class="socials">
+          <a href="#" data-placeholder="GitHub" aria-label="GitHub"><svg viewBox="0 0 24 24" width="22" height="22" fill="currentColor"><path d="M12 .5a11.5 11.5 0 0 0-3.64 22.41c.58.1.79-.25.79-.56v-2c-3.2.7-3.87-1.37-3.87-1.37-.52-1.33-1.28-1.69-1.28-1.69-1.04-.71.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.76 2.7 1.25 3.36.96.1-.75.4-1.25.73-1.54-2.55-.29-5.24-1.28-5.24-5.69 0-1.26.45-2.28 1.19-3.09-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.17 1.18a11 11 0 0 1 5.78 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.23 2.76.11 3.05.74.81 1.19 1.83 1.19 3.09 0 4.42-2.7 5.39-5.27 5.68.41.36.78 1.06.78 2.14v3.17c0 .31.21.67.8.56A11.5 11.5 0 0 0 12 .5Z"/></svg></a>
+          <a href="#" data-placeholder="LinkedIn" aria-label="LinkedIn"><svg viewBox="0 0 24 24" width="22" height="22" fill="currentColor"><path d="M20.45 20.45h-3.56v-5.57c0-1.33-.03-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94v5.67H9.34V9h3.42v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.45v6.29ZM5.34 7.43a2.07 2.07 0 1 1 0-4.13 2.07 2.07 0 0 1 0 4.13ZM7.12 20.45H3.56V9h3.56v11.45ZM22.23 0H1.77C.79 0 0 .77 0 1.73v20.54C0 23.23.79 24 1.77 24h20.46c.98 0 1.77-.77 1.77-1.73V1.73C24 .77 23.21 0 22.23 0Z"/></svg></a>
+        </div>
+      </div>
+
+      <div class="hero-visual">
+        <div class="orbit o1"></div><div class="orbit o2"></div><div class="orbit o3"></div>
+        <div class="avatar">
+          <img src="images/profile.jpg" alt="Portrait of Duvvuru Varshith Reddy in a black blazer" width="400" height="440">
+        </div>
+        <img class="float-icon f1" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" alt="HTML5">
+        <img class="float-icon f2" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" alt="CSS3">
+        <img class="float-icon f3" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" alt="JavaScript">
+        <img class="float-icon f4" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" alt="Python">
+        <img class="float-icon f5" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" alt="Java">
+      </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section id="about" class="section">
+      <h2 class="reveal">About Me</h2>
+      <div class="about-grid">
+        <div class="glass reveal">
+          <p>I'm <strong>Duvvuru Varshith Reddy</strong>, a B.Tech Computer Science and Engineering (AI &amp; ML) student at Audisankara College of Engineering and Technology. I live in Gudur, Andhra Pradesh, India.</p>
+          <p>My goal is to become a software developer. I enjoy building small web and Java projects, learning new tools, and improving a little every week.</p>
+        </div>
+        <div class="glass facts reveal">
+          <dl>
+            <dt>Name</dt><dd>Duvvuru Varshith Reddy</dd>
+            <dt>Education</dt><dd>B.Tech CSE (AI &amp; ML), pursuing</dd>
+            <dt>College</dt><dd>Audisankara College of Engineering and Technology</dd>
+            <dt>Location</dt><dd>Gudur, Andhra Pradesh, India</dd>
+            <dt>Goal</dt><dd>Aspiring Software Developer</dd>
+          </dl>
+        </div>
+      </div>
+    </section>
+
+    <!-- SKILLS -->
+    <section id="skills" class="section">
+      <h2 class="reveal">Skills</h2>
+      <div class="skills-grid">
+        <article class="glass skill reveal"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" alt="" loading="lazy"><h3>Python</h3><p>Basics</p><div class="bar"><i style="--w:45%"></i></div></article>
+        <article class="glass skill reveal"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" alt="" loading="lazy"><h3>Java</h3><p>Basics</p><div class="bar"><i style="--w:45%"></i></div></article>
+        <article class="glass skill reveal"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" alt="" loading="lazy"><h3>HTML</h3><p>Beginner</p><div class="bar"><i style="--w:65%"></i></div></article>
+        <article class="glass skill reveal"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" alt="" loading="lazy"><h3>CSS</h3><p>Beginner</p><div class="bar"><i style="--w:60%"></i></div></article>
+        <article class="glass skill reveal"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" alt="" loading="lazy"><h3>JavaScript</h3><p>Beginner</p><div class="bar"><i style="--w:50%"></i></div></article>
+        <article class="glass skill reveal"><span class="badge-icon" aria-hidden="true">SQL</span><h3>SQL</h3><p>Beginner</p><div class="bar"><i style="--w:45%"></i></div></article>
+        <article class="glass skill reveal"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" alt="" loading="lazy"><h3>Git and GitHub</h3><p>Beginner</p><div class="bar"><i style="--w:50%"></i></div></article>
+        <article class="glass skill reveal"><span class="badge-icon" aria-hidden="true">MS</span><h3>MS Office</h3><p>Comfortable</p><div class="bar"><i style="--w:70%"></i></div></article>
+      </div>
+    </section>
+
+    <!-- EDUCATION -->
+    <section id="education" class="section">
+      <h2 class="reveal">Education</h2>
+      <ol class="timeline">
+        <li class="reveal"><span class="dot"></span><div class="glass"><h3>B.Tech CSE (AI &amp; ML)</h3><p>Audisankara College of Engineering and Technology, Gudur</p><small>Currently pursuing</small></div></li>
+        <!-- Add earlier education here, e.g. Intermediate and SSC, when you have the details -->
+      </ol>
+    </section>
+
+    <!-- PROJECTS -->
+    <section id="projects" class="section">
+      <h2 class="reveal">Projects</h2>
+      <div class="projects-grid">
+        <article class="glass project tilt reveal"><h3>E-Commerce Website</h3><p>A shopping website project with product listings and a browsing layout.</p><div class="links"><a href="#" data-placeholder="GitHub">GitHub</a><a href="#" data-placeholder="Live Demo">Live Demo</a></div></article>
+        <article class="glass project tilt reveal"><h3>Student CRUD Application</h3><p>An application to create, view, update and delete student records.</p><div class="links"><a href="#" data-placeholder="GitHub">GitHub</a><a href="#" data-placeholder="Live Demo">Live Demo</a></div></article>
+        <article class="glass project tilt reveal"><h3>Employee CRUD Application</h3><p>An application to create, view, update and delete employee records.</p><div class="links"><a href="#" data-placeholder="GitHub">GitHub</a><a href="#" data-placeholder="Live Demo">Live Demo</a></div></article>
+        <article class="glass project tilt reveal"><h3>ATM Project (Java)</h3><p>A Java program that simulates basic ATM operations.</p><div class="links"><a href="#" data-placeholder="GitHub">GitHub</a><a href="#" data-placeholder="Live Demo">Live Demo</a></div></article>
+        <article class="glass project tilt reveal"><h3>Quiz Application</h3><p>A quiz app that asks questions and shows your score.</p><div class="links"><a href="#" data-placeholder="GitHub">GitHub</a><a href="#" data-placeholder="Live Demo">Live Demo</a></div></article>
+        <article class="glass project tilt reveal"><h3>Word Finder Game</h3><p>A word game where the player searches for words.</p><div class="links"><a href="#" data-placeholder="GitHub">GitHub</a><a href="#" data-placeholder="Live Demo">Live Demo</a></div></article>
+      </div>
+    </section>
+
+    <!-- CERTIFICATES -->
+    <section id="certificates" class="section">
+      <h2 class="reveal">Certificates</h2>
+      <div class="cert-grid">
+        <article class="glass cert tilt reveal"><div class="cert-art" aria-hidden="true">🎓</div><h3>NPTEL</h3><a href="#" data-placeholder="Certificate">View certificate</a></article>
+        <article class="glass cert tilt reveal"><div class="cert-art" aria-hidden="true">🎓</div><h3>IBM SkillsBuild</h3><a href="#" data-placeholder="Certificate">View certificate</a></article>
+        <article class="glass cert tilt reveal"><div class="cert-art" aria-hidden="true">🎓</div><h3>Saylor Academy</h3><a href="#" data-placeholder="Certificate">View certificate</a></article>
+        <article class="glass cert tilt reveal"><div class="cert-art" aria-hidden="true">🏆</div><h3>Hackathon Participation</h3><a href="#" data-placeholder="Certificate">View certificate</a></article>
+        <article class="glass cert tilt reveal"><div class="cert-art" aria-hidden="true">🤖</div><h3>NxtWave + IBM SkillsBuild AI Course</h3><a href="#" data-placeholder="Certificate">View certificate</a></article>
+      </div>
+    </section>
+
+    <!-- INTERNSHIP -->
+    <section id="internship" class="section">
+      <h2 class="reveal">Internship</h2>
+      <div class="glass intern reveal">
+        <h3>NexMind Software Solutions</h3>
+        <p>Completed an internship at NexMind Software Solutions.</p>
+        <!-- Add role, duration and what you worked on when you have them -->
+        <a href="#" data-placeholder="Internship certificate" class="btn btn-ghost">View internship certificate</a>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact" class="section">
+      <h2 class="reveal">Contact</h2>
+      <div class="contact-grid">
+        <form id="contactForm" class="glass reveal" novalidate>
+          <label for="name">Name</label>
+          <input id="name" name="name" type="text" autocomplete="name" required>
+          <small class="err" id="nameErr" role="alert"></small>
+          <label for="email">Email</label>
+          <input id="email" name="email" type="email" autocomplete="email" required>
+          <small class="err" id="emailErr" role="alert"></small>
+          <label for="message">Message</label>
+          <textarea id="message" name="message" rows="5" required></textarea>
+          <small class="err" id="msgErr" role="alert"></small>
+          <button type="submit" class="btn btn-primary">Send message</button>
+          <p id="formStatus" role="status"></p>
+        </form>
+        <div class="glass reveal contact-info">
+          <h3>Let's connect</h3>
+          <p>Gudur, Andhra Pradesh, India</p>
+          <div class="socials">
+            <a href="#" data-placeholder="GitHub" aria-label="GitHub"><svg viewBox="0 0 24 24" width="22" height="22" fill="currentColor"><path d="M12 .5a11.5 11.5 0 0 0-3.64 22.41c.58.1.79-.25.79-.56v-2c-3.2.7-3.87-1.37-3.87-1.37-.52-1.33-1.28-1.69-1.28-1.69-1.04-.71.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.76 2.7 1.25 3.36.96.1-.75.4-1.25.73-1.54-2.55-.29-5.24-1.28-5.24-5.69 0-1.26.45-2.28 1.19-3.09-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.17 1.18a11 11 0 0 1 5.78 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.23 2.76.11 3.05.74.81 1.19 1.83 1.19 3.09 0 4.42-2.7 5.39-5.27 5.68.41.36.78 1.06.78 2.14v3.17c0 .31.21.67.8.56A11.5 11.5 0 0 0 12 .5Z"/></svg></a>
+            <a href="#" data-placeholder="LinkedIn" aria-label="LinkedIn"><svg viewBox="0 0 24 24" width="22" height="22" fill="currentColor"><path d="M20.45 20.45h-3.56v-5.57c0-1.33-.03-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94v5.67H9.34V9h3.42v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.45v6.29ZM5.34 7.43a2.07 2.07 0 1 1 0-4.13 2.07 2.07 0 0 1 0 4.13ZM7.12 20.45H3.56V9h3.56v11.45ZM22.23 0H1.77C.79 0 0 .77 0 1.73v20.54C0 23.23.79 24 1.77 24h20.46c.98 0 1.77-.77 1.77-1.73V1.73C24 .77 23.21 0 22.23 0Z"/></svg></a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer><p>© <span id="year"></span> Duvvuru Varshith Reddy</p></footer>
+  <button id="toTop" class="to-top" aria-label="Back to top">↑</button>
+  <div id="toast" role="status" aria-live="polite"></div>
+  <script src="script.js"></script>
+</body>
+</html>
